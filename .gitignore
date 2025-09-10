@@ -1,0 +1,21 @@
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Gradle
+.gradle/
+build/
+gradle.properties
+
+# Build output
+out/
+bin/
+
+# Log files
+*.log
+
+# Operating System files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+name: frogs
+version: '0.1.0+mc1.21.8-20250909'
+main: net.hanapulsar.frogs.Frogs
+api-version: '1.21.8'
+authors: [ hanapulsar ]
+description: frogs
