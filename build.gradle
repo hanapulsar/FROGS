@@ -7,6 +7,7 @@ group = 'net.hanapulsar'
 version = '0.1.0+mc1.21.8-20250909'
 
 repositories {
+    mavenLocal()
     mavenCentral()
     maven {
         name = "papermc-repo"
@@ -15,7 +16,13 @@ repositories {
 }
 
 dependencies {
-    compileOnly("io.papermc.paper:paper-api:1.21.8-R0.1-SNAPSHOT")
+    // Paper plugin API
+    compileOnly "io.papermc.paper:paper-api:1.21.8-R0.1-SNAPSHOT"
+
+    // Spigot NMS with Mojang mappings
+    compileOnly("org.spigotmc:spigot:1.21.8-R0.1-SNAPSHOT:remapped-mojang") {
+        exclude group: "org.spigotmc", module: "spigot-api"
+    }
 }
 
 tasks {
