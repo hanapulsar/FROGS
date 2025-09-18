@@ -1,6 +1,10 @@
 name: frogs
-version: '0.1.0+mc1.21.8-20250909'
+version: '0.1.1+mc1.21.8-20250911'
 main: net.hanapulsar.frogs.Frogs
 api-version: '1.21.8'
 authors: [ hanapulsar ]
 description: frogs
+commands:
+  spawnsolidblock:
+    description: Spawns a solid block in the air.
+    usage: /spawnsolidblock
